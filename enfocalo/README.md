@@ -21,7 +21,7 @@ Se reutiliza la aplicación estática publicada por Enfócalo, incluido su runti
 - Colores por población de 2025 del índice original: menos de 1.000, 1.000–9.999, 10.000–49.999, 50.000–249.999 y al menos 250.000 habitantes. Blanco significa sin dato. No representa valoración, densidad ni afinidad política.
 - En el explorador, seleccionar una provincia anima su silueta hacia el detalle municipal. Se mantienen los filtros y el listado original. Seleccionar un municipio muestra población y enlace a su ficha.
 - En el comparador, el mapa añade y quita municipios, también de provincias distintas, y se sincroniza con buscador, etiquetas y URL. Límite original de cinco municipios. Panel plegable, ampliación, arrastre y navegación mediante flechas, Intro y espacio.
-- El puente del componente `CompareApp` en `0utgwcz_9pd8u.js` recibe `enfocalo:toggle-municipality` y `enfocalo:clear-comparison`, y publica `enfocalo:comparison` con los códigos seleccionados. Sus efectos se desmontan al salir. Esta adaptación debe conservarse al actualizar el runtime.
+- El puente del componente `CompareApp` en `0utgwcz_9pd8u-atlas2.js` recibe `enfocalo:toggle-municipality` y `enfocalo:clear-comparison`, y publica `enfocalo:comparison` con los códigos seleccionados. Sus efectos se desmontan al salir. Esta adaptación debe conservarse al actualizar el runtime.
 
 Los datos son una instantánea: futuras actualizaciones en enfocalo.es no se sincronizan automáticamente. Antes de actualizar los archivos compilados debe repetirse la adaptación de la subruta y comprobar los flujos de navegación. La copia conserva la URL canónica del sitio original e incluye `noindex, nofollow`.
 
