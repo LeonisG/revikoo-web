@@ -1,0 +1,14 @@
+{
+  "source": "Instituto Geográfico Nacional (IGN), WFS INSPIRE de unidades administrativas",
+  "url": "https://www.ign.es/wfs-inspire/unidades-administrativas",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
+  "attribution": "Obra derivada de BDLJE CC-BY 4.0 ign.es",
+  "downloaded_on": "2026-12-01",
+  "municipalities": 8132,
+  "provinces_and_autonomous_cities": 52,
+  "processing": "GetFeature de au:AdministrativeUnit en EPSG:4326, filtro nationalCode 34??PPPP*. Unión por los cinco últimos dígitos con code5 del índice original. Simplificación Shapely de 0,00045 grados conservando topología de cada entidad. Proyección local equirectangular por provincia, con coseno de latitud media, ajuste uniforme al viewBox 600x440, redondeo a 0,1 unidades SVG. Se conservan municipios pequeños, multipolígonos y huecos. Centroides de navegación: puntos representativos dentro de cada geometría. Cartografía orientativa simplificada, no apta para deslindes.",
+  "values": "Población 2025 y nombres del archivo original data/municipios_index.json de Enfócalo, sin modificación. No se calcula densidad ni indicador de gestión.",
+  "classes_population": [0, 1000, 10000, 50000, 250000],
+  "overview": "provinces.json conserva la cartografía simplificada del sitio original, con su metadato de fuente, atribución y procesamiento. Canarias en recuadro."
+}
