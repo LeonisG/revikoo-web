@@ -85,3 +85,10 @@ input,select,textarea{min-height:48px}select{padding:10px 14px}
 /* The original app has a row gap; join toolbar and map into one surface. */
 .compare-app:has(>.atlas-pick){row-gap:24px}.compare-app .cmp-pick.atlas-pick+.atlas-compare{margin-top:-24px;border-radius:0 0 28px 28px!important}
 .page-elections .elx-bar--loc{border:0;border-radius:24px}
+/* Keep the whole SVG inside the circular mask, including its pointer motion. */
+.focus-atlas .hv-spain{inset:17%;width:66%!important;height:66%!important}
+@media(max-width:640px){
+ .home-v2 .hero-grid{grid-template-areas:'copy' 'art' 'search' 'election'}
+ .home-v2 .hero-copy .lead{max-width:100%;min-height:0}
+ .focus-atlas{position:relative;grid-area:art;justify-self:center;right:auto;top:auto;width:min(72vw,280px);height:auto;aspect-ratio:1;margin:4px auto 30px;opacity:1}
+}
