@@ -1,0 +1,40 @@
+1:"$Sreact.fragment"
+2:"/enfocalo/_next/static/chunks/08vpou3krwd5m.js"
+3:"/enfocalo/_next/static/chunks/2xi0pxepn9yfm.js"
+4:I[11589,["$2","$3"],"LocaleChrome"]
+5:I[36852,["$2","$3"],"SiteHeader"]
+6:I[39756,["$2","$3"],"default"]
+7:I[37457,["$2","$3"],"default"]
+8:"/enfocalo/_next/static/chunks/413x2_09-_fbm.js"
+9:I[43068,["$2","$3","$8"],"NotFoundBody"]
+a:I[8745,["$2","$3"],"SiteFooter"]
+f:"$Sreact.suspense"
+10:"/enfocalo/_next/static/chunks/28gcst-chcfhr.js"
+11:"/enfocalo/_next/static/chunks/1u1-h7j2yhiuj.js"
+12:"/enfocalo/_next/static/chunks/14gxcuej0dgp0.js"
+13:"/enfocalo/_next/static/chunks/3noj538lf456m.js"
+14:"/enfocalo/_next/static/chunks/30wsst8ody92q.js"
+15:"/enfocalo/_next/static/chunks/1wcb6qvqshu-i.js"
+16:"ProgrammesWorkspace"
+17:I[94324,["$2","$3","$10","$11","$12","$13","$14","$15"],"$16"]
+18:I[97367,["$2","$3"],"OutletBoundary"]
+1a:"ViewportBoundary"
+1b:I[97367,["$2","$3"],"$1a"]
+1d:"MetadataBoundary"
+1e:I[97367,["$2","$3"],"$1d"]
+20:I[68027,["$2","$3"],"default",1]
+:HL["/enfocalo/_next/static/chunks/3k1zrz_4ckyuz.css","style"]
+:HL["/enfocalo/_next/static/chunks/17f8kiq9esfms.css","style"]
+:HC["/",""]
+:HL["/enfocalo/_next/static/chunks/3fc97lzkjrcng.css","style"]
+:HL["/enfocalo/_next/static/chunks/1_136ae1-zkb7.css","style"]
+c:X
+e:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"container page page-elections","children":["$","$f",null,{"fallback":["$","p",null,{"role":"status","children":"Cargando…"}],"children":["$","$L17",null,{}]}]}],[["$","link","0",{"rel":"stylesheet","href":"/enfocalo/_next/static/chunks/3fc97lzkjrcng.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/enfocalo/_next/static/chunks/28gcst-chcfhr.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/enfocalo/_next/static/chunks/1u1-h7j2yhiuj.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/enfocalo/_next/static/chunks/14gxcuej0dgp0.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/enfocalo/_next/static/chunks/3noj538lf456m.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/enfocalo/_next/static/chunks/30wsst8ody92q.js","async":true,"nonce":"$undefined"}],["$","script","script-5",{"src":"/enfocalo/_next/static/chunks/1wcb6qvqshu-i.js","async":true,"nonce":"$undefined"}]],["$","$L18",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":false,"v":null}}]]
+d:[["children",{"s":"programas","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$c"},"c":"$Qe"}]]
+b:[["children",{"s":"elecciones","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$c"},"c":"$Qd"}]]
+0:{"P":null,"c":["","elecciones","programas",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/enfocalo/_next/static/chunks/3k1zrz_4ckyuz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/enfocalo/_next/static/chunks/17f8kiq9esfms.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/enfocalo/_next/static/chunks/08vpou3krwd5m.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/enfocalo/_next/static/chunks/2xi0pxepn9yfm.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"es","children":["$","body",null,{"children":[["$","$L4",null,{}],null,["$","$L5",null,{}],["$","main",null,{"id":"contenido","children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L9",null,{}],[["$","link","0",{"rel":"stylesheet","href":"/enfocalo/_next/static/chunks/1_136ae1-zkb7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$La",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":"$L1c"}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":"$L1f"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$20",[["$","link","0",{"rel":"stylesheet","href":"/enfocalo/_next/static/chunks/3k1zrz_4ckyuz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/enfocalo/_next/static/chunks/17f8kiq9esfms.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"obs-4b3891404bdba27609cb"}
+c:C
+1c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]
+21:I[27201,["$2","$3"],"IconMark"]
+19:null
+1f:[["$","title","0",{"children":"Comparador de partidos · Enfócalo"}],["$","meta","1",{"name":"description","content":"Compara qué dicen los programas electorales comprobados del 29-N sobre un tema, partido a partido y con la página de cada documento."}],["$","link","2",{"rel":"manifest","href":"/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://enfocalo.es/elecciones/programas/"}],["$","meta","5",{"property":"og:title","content":"Comparador de partidos"}],["$","meta","6",{"property":"og:description","content":"Compara qué dicen los programas electorales comprobados del 29-N sobre un tema, partido a partido y con la página de cada documento."}],["$","meta","7",{"property":"og:url","content":"https://enfocalo.es/elecciones/programas/"}],["$","meta","8",{"property":"og:site_name","content":"Enfócalo"}],["$","meta","9",{"property":"og:locale","content":"es_ES"}],["$","meta","10",{"property":"og:image","content":"https://enfocalo.es/enfocalo/brand/og-1200x630.png"}],["$","meta","11",{"property":"og:image:type","content":"image/png"}],["$","meta","12",{"property":"og:image:width","content":"1200"}],["$","meta","13",{"property":"og:image:height","content":"630"}],["$","meta","14",{"property":"og:image:alt","content":"enfócalo"}],["$","meta","15",{"property":"og:type","content":"website"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"Comparador de partidos"}],["$","meta","18",{"name":"twitter:description","content":"Compara qué dicen los programas electorales comprobados del 29-N sobre un tema, partido a partido y con la página de cada documento."}],["$","meta","19",{"name":"twitter:image","content":"https://enfocalo.es/enfocalo/brand/og-1200x630.png"}],["$","link","20",{"rel":"icon","href":"/favicon.ico","sizes":"16x16 32x32 48x48"}],["$","link","21",{"rel":"icon","href":"/enfocalo/brand/favicon-32x32.png","type":"image/png","sizes":"32x32"}],["$","link","22",{"rel":"icon","href":"/enfocalo/brand/favicon-16x16.png","type":"image/png","sizes":"16x16"}],["$","link","23",{"rel":"apple-touch-icon","href":"/enfocalo/brand/apple-touch-icon.png","sizes":"180x180","type":"image/png"}],["$","$L21","24",{}]]

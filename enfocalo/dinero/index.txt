@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/enfocalo/_next/static/chunks/08vpou3krwd5m.js"
+3:"/enfocalo/_next/static/chunks/2xi0pxepn9yfm.js"
+4:I[11589,["$2","$3"],"LocaleChrome"]
+5:I[36852,["$2","$3"],"SiteHeader"]
+6:I[39756,["$2","$3"],"default"]
+7:I[37457,["$2","$3"],"default"]
+8:"/enfocalo/_next/static/chunks/413x2_09-_fbm.js"
+9:I[43068,["$2","$3","$8"],"NotFoundBody"]
+a:I[8745,["$2","$3"],"SiteFooter"]
+e:"$Sreact.suspense"
+f:"/enfocalo/_next/static/chunks/0s803wg-qo3-0.js"
+10:"/enfocalo/_next/static/chunks/30wsst8ody92q.js"
+11:"/enfocalo/_next/static/chunks/14gxcuej0dgp0.js"
+12:I[2943,["$2","$3","$f","$10","$11"],"DineroView"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+15:"ViewportBoundary"
+16:I[97367,["$2","$3"],"$15"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1b:I[68027,["$2","$3"],"default",1]
+:HL["/enfocalo/_next/static/chunks/3k1zrz_4ckyuz.css","style"]
+:HL["/enfocalo/_next/static/chunks/17f8kiq9esfms.css","style"]
+:HC["/",""]
+:HL["/enfocalo/_next/static/chunks/2o9ca1gmvhsvw.css","style"]
+:HL["/enfocalo/_next/static/chunks/1_136ae1-zkb7.css","style"]
+c:X
+d:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"container page","children":[["$","header",null,{"className":"page-head","children":[["$","p",null,{"className":"eyebrow","children":"Dinero público"}],["$","h1",null,{"children":"¿Dónde va el dinero público?"}],"$undefined"]}],["$","$e",null,{"fallback":["$","p",null,{"role":"status","children":"Cargando…"}],"children":["$","$L12",null,{}]}]]}],[["$","link","0",{"rel":"stylesheet","href":"/enfocalo/_next/static/chunks/2o9ca1gmvhsvw.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/enfocalo/_next/static/chunks/0s803wg-qo3-0.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/enfocalo/_next/static/chunks/30wsst8ody92q.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/enfocalo/_next/static/chunks/14gxcuej0dgp0.js","async":true,"nonce":"$undefined"}]],["$","$L13",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":false,"v":null}}]]
+b:[["children",{"s":"dinero","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$c"},"c":"$Qd"}]]
+0:{"P":null,"c":["","dinero",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/enfocalo/_next/static/chunks/3k1zrz_4ckyuz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/enfocalo/_next/static/chunks/17f8kiq9esfms.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/enfocalo/_next/static/chunks/08vpou3krwd5m.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/enfocalo/_next/static/chunks/2xi0pxepn9yfm.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"es","children":["$","body",null,{"children":[["$","$L4",null,{}],null,["$","$L5",null,{}],["$","main",null,{"id":"contenido","children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L9",null,{}],[["$","link","0",{"rel":"stylesheet","href":"/enfocalo/_next/static/chunks/1_136ae1-zkb7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$La",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":"$L17"}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":"$L1a"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1b",[["$","link","0",{"rel":"stylesheet","href":"/enfocalo/_next/static/chunks/3k1zrz_4ckyuz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/enfocalo/_next/static/chunks/17f8kiq9esfms.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"obs-4b3891404bdba27609cb"}
+c:C
+17:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]
+1c:I[27201,["$2","$3"],"IconMark"]
+14:null
+1a:[["$","title","0",{"children":"¿Dónde va el dinero público? · Enfócalo"}],["$","meta","1",{"name":"description","content":"Gasto de las administraciones públicas en 2024 por funciones, con su fuente oficial (IGAE)."}],["$","link","2",{"rel":"manifest","href":"/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://enfocalo.es/dinero/"}],["$","meta","5",{"property":"og:title","content":"¿Dónde va el dinero público?"}],["$","meta","6",{"property":"og:description","content":"Gasto de las administraciones públicas en 2024 por funciones, con su fuente oficial (IGAE)."}],["$","meta","7",{"property":"og:url","content":"https://enfocalo.es/dinero/"}],["$","meta","8",{"property":"og:site_name","content":"Enfócalo"}],["$","meta","9",{"property":"og:locale","content":"es_ES"}],["$","meta","10",{"property":"og:image","content":"https://enfocalo.es/enfocalo/brand/og-1200x630.png"}],["$","meta","11",{"property":"og:image:type","content":"image/png"}],["$","meta","12",{"property":"og:image:width","content":"1200"}],["$","meta","13",{"property":"og:image:height","content":"630"}],["$","meta","14",{"property":"og:image:alt","content":"enfócalo"}],["$","meta","15",{"property":"og:type","content":"website"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"¿Dónde va el dinero público?"}],["$","meta","18",{"name":"twitter:description","content":"Gasto de las administraciones públicas en 2024 por funciones, con su fuente oficial (IGAE)."}],["$","meta","19",{"name":"twitter:image","content":"https://enfocalo.es/enfocalo/brand/og-1200x630.png"}],["$","link","20",{"rel":"icon","href":"/favicon.ico","sizes":"16x16 32x32 48x48"}],["$","link","21",{"rel":"icon","href":"/enfocalo/brand/favicon-32x32.png","type":"image/png","sizes":"32x32"}],["$","link","22",{"rel":"icon","href":"/enfocalo/brand/favicon-16x16.png","type":"image/png","sizes":"16x16"}],["$","link","23",{"rel":"apple-touch-icon","href":"/enfocalo/brand/apple-touch-icon.png","sizes":"180x180","type":"image/png"}],["$","$L1c","24",{}]]
