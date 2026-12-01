@@ -30,7 +30,7 @@
     document.querySelectorAll('.brandmark').forEach(mark=>{
       if(mark.dataset.designed) return;
       mark.dataset.designed='true';
-      const img=document.createElement('img'); img.src=base+'/design/symbol.svg?v=atlas2-20261201'; img.alt=''; img.className='focus-symbol'; mark.append(img);
+      const img=document.createElement('img'); img.src=base+'/design/symbol.svg?v=atlas3-20261201'; img.alt=''; img.className='focus-symbol'; mark.append(img);
     });
     const grid=document.querySelector('.hero-grid');
     if(grid && !grid.querySelector('.focus-atlas')) {

@@ -235,7 +235,7 @@ html[data-section=proximamente] h1{font-size:clamp(3.5rem,7vw,7.4rem)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.focus-atlas .hv-spain{transform:rotate(-7deg)}}
 
 /* Data workspaces: typography and spacing adapt to dense interactive content. */
-.brandmark{background:url('/enfocalo/design/symbol.svg?v=atlas2-20261201') center/contain no-repeat}
+.brandmark{background:url('/enfocalo/design/symbol.svg?v=atlas3-20261201') center/contain no-repeat}
 .home-election-card .countdown [class*="notice"],.home-election-card .countdown [role="status"]{background:transparent!important;color:#c9d2de!important;border:0!important;padding:0!important}
 .home-election-card .countdown strong{color:var(--paper)}
 .home-election-card .countdown>div{background:transparent;color:#c9d2de;padding:8px 0 0;border:0}

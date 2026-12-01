@@ -121,7 +121,9 @@
   function createComparison(app){
     const el=document.createElement('details');el.className='atlas-compare';el.open=true;
     el.innerHTML='<summary>Seleccionar en el mapa <span class="atlas-selected-count"></span></summary><div class="atlas-compare-layout"><div class="atlas-country"><label for="atlas-province">Provincia</label><select id="atlas-province"></select><p class="atlas-compare-note">Elige una provincia y pulsa sus municipios para añadirlos o quitarlos de la comparación. De dos a cinco municipios.</p></div></div>';
-    app.prepend(el);const detail=new Detail(true),layout=el.querySelector('.atlas-compare-layout'),country=el.querySelector('.atlas-country'),select=el.querySelector('select');layout.append(detail.el);
+    const pick=app.querySelector('.cmp-pick');if(!pick)return;
+    pick.after(el);const detail=new Detail(true),layout=el.querySelector('.atlas-compare-layout'),country=el.querySelector('.atlas-country'),select=el.querySelector('select');layout.append(detail.el);
+    const provincePicker=document.createElement('div');provincePicker.className='atlas-province-picker';provincePicker.append(country.querySelector('label'),select);pick.append(provincePicker);pick.classList.add('atlas-pick');
     comparison={el,detail,select};
     const provinces=overview.provinces.filter(p=>index.provinces[p.prov]);
     [...provinces].sort((a,b)=>nameOf(a.prov).localeCompare(nameOf(b.prov),'es')).forEach(p=>{const option=document.createElement('option');option.value=p.prov;option.textContent=nameOf(p.prov);select.append(option)});
