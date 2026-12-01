@@ -27,7 +27,7 @@
     if(!overview||!index)return;
     const grid=document.querySelector('.mn-terr .terr-grid');
     if(grid){
-      if(!explorer||!explorer.el.isConnected){explorer=new Detail(false);grid.append(explorer.el);lastProvince=''}
+      if(!explorer||!explorer.el.isConnected){explorer=new Detail(false);explorer.el.hidden=true;grid.append(explorer.el);lastProvince=''}
       const nodes=[...grid.querySelectorAll('.map-prov')],active=nodes.find(e=>e.getAttribute('aria-pressed')==='true');
       const p=active?overview.provinces.filter(p=>index.provinces[p.prov])[nodes.indexOf(active)]?.prov:'';
       if(p!==lastProvince){lastProvince=p;grid.closest('.mn-terr').classList.toggle('with-detail',!!p);explorer.el.hidden=!p;if(p)explorer.show(p,active);else explorer.cancel()}
@@ -130,7 +130,7 @@
     const paths=provinces.map((p,i)=>{const path=svgEl('path',{d:p.d,role:'button',tabindex:p.prov==='28'?'0':'-1','aria-label':nameOf(p.prov),'aria-pressed':'false','data-province':p.prov});path.addEventListener('click',()=>choose(p.prov,path));path.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(p.prov,path)}else if(e.key.startsWith('Arrow')){e.preventDefault();directional(paths,i,e.key,provinces.map(p=>p.c))}});svg.append(path);return path});
     function choose(p,source){select.value=p;paths.forEach(path=>{const yes=path.dataset.province===p;path.setAttribute('aria-pressed',String(yes));path.setAttribute('tabindex',yes?'0':'-1')});detail.show(p,source)}
     select.addEventListener('change',()=>choose(select.value,paths.find(p=>p.dataset.province===select.value)));
-    choose(codes[0]?.slice(0,2)||'28');syncComparison(codes);
+    const firstProvince=codes[0]?.slice(0,2);choose(index.provinces[firstProvince]?firstProvince:'28');syncComparison(codes);
   }
   function syncComparison(next){codes=next;comparison?.detail.sync();if(comparison)comparison.el.querySelector('.atlas-selected-count').textContent=`${codes.length} / 5 seleccionados`}
   document.addEventListener('enfocalo:comparison',e=>syncComparison(e.detail.codes));
