@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <title>Ficha de iglesia · Iglesias de Madrid por dentro</title>
+  <meta name="description" content="Ficha de una iglesia de la Comunidad de Madrid: ubicación, datos para la visita y recorrido.">
+  <meta name="robots" content="noindex,follow">
+  <meta name="theme-color" content="#F5F1E8">
+  <link rel="icon" href="../../assets/img/logo/revikoo-symbol.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../assets/css/iglesias.css">
+  <link rel="stylesheet" href="../assets/css/mapa.css">
+  <script type="module" src="../assets/js/ficha.js"></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="cabecera__fila">
+      <a class="cabecera__titulo" href="../">Iglesias de Madrid</a>
+      <nav class="cabecera__nav" aria-label="Navegación de la página">
+        <a class="cabecera__enlace cabecera__enlace--recorrido" href="../mapa/" data-volver-mapa>Mapa</a>
+        <a class="cabecera__enlace" href="../../" aria-label="Volver a Revikoo"><span aria-hidden="true">←&nbsp;</span><span class="cabecera__largo">Volver a&nbsp;</span>Revikoo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" class="ficha-dir">
+    <div class="contenedor">
+      <p class="migas"><a href="../mapa/" data-volver-mapa>Mapa de iglesias</a> <span aria-hidden="true">›</span> <span data-migas-lugar>…</span></p>
+
+      <div data-ficha hidden>
+        <h1 class="ficha-dir__titulo" data-nombre></h1>
+        <p class="ficha-dir__lugar" data-lugar></p>
+        <p class="ficha-dir__insignias" data-insignias></p>
+
+        <div class="ficha-dir__rejilla">
+          <div>
+            <p class="ficha-dir__acciones">
+              <a class="boton boton--principal" data-google target="_blank" rel="noopener">Abrir en Google Maps</a>
+              <a class="boton boton--secundario" data-llegar target="_blank" rel="noopener">Cómo llegar</a>
+            </p>
+
+            <section class="ficha-dir__bloque" aria-labelledby="t-visita">
+              <h2 id="t-visita" class="ficha-dir__subtitulo">Para decidir la visita</h2>
+              <dl class="ficha__lista" data-visita></dl>
+            </section>
+
+            <section class="ficha-dir__bloque" aria-labelledby="t-recorrido">
+              <h2 id="t-recorrido" class="ficha-dir__subtitulo">Recorrido por dentro</h2>
+              <div class="recorrido-pendiente" data-recorrido></div>
+            </section>
+
+            <section class="ficha-dir__bloque" aria-labelledby="t-datos">
+              <h2 id="t-datos" class="ficha-dir__subtitulo">Datos de contacto</h2>
+              <dl class="ficha__lista" data-datos></dl>
+              <p class="ficha-dir__nota" data-nota></p>
+            </section>
+          </div>
+
+          <aside>
+            <div class="mini-mapa">
+              <div class="mapa" data-mini-mapa role="img" aria-label="Ubicación en el mapa"></div>
+              <p class="mini-mapa__aviso" data-mini-aviso hidden>No se ha podido cargar el mapa.</p>
+            </div>
+            <section class="ficha-dir__bloque" aria-labelledby="t-cercanas">
+              <h2 id="t-cercanas" class="ficha-dir__subtitulo">Iglesias cercanas</h2>
+              <ol class="cercanas" data-cercanas></ol>
+            </section>
+          </aside>
+        </div>
+      </div>
+
+      <div data-no-encontrada hidden>
+        <h1 class="ficha-dir__titulo">No encontramos esa iglesia</h1>
+        <p>El enlace puede estar incompleto o la iglesia ya no figura en el listado.</p>
+        <p><a class="boton boton--principal" href="../mapa/">Ir al mapa de iglesias</a></p>
+      </div>
+
+      <p data-cargando>Cargando ficha…</p>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__fila">
+      <p>Datos: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">colaboradores de OpenStreetMap</a> (ODbL).</p>
+      <p><a href="../">Iglesias de Madrid por dentro</a></p>
+      <p><a href="../../">Volver a Revikoo</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <title>Iglesias de Madrid por dentro</title>
+  <meta name="description" content="Recorre un interior de demostración en 360°: mira desde la entrada, los bancos y el frente de la nave antes de visitar una iglesia.">
+  <!-- Demo pública: fuera del índice y del sitemap hasta disponer de la primera ficha real. -->
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://revikoo.com/iglesias/">
+  <meta name="theme-color" content="#F5F1E8">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:url" content="https://revikoo.com/iglesias/">
+  <meta property="og:title" content="Iglesias de Madrid por dentro">
+  <meta property="og:description" content="Recorre un interior de demostración. Mira desde la entrada, los bancos y el frente de la nave.">
+  <meta property="og:image" content="https://revikoo.com/iglesias/assets/img/demo/portada-escritorio.jpg">
+  <meta property="og:image:width" content="2400">
+  <meta property="og:image:height" content="1350">
+  <meta property="og:image:alt" content="Interior recreado de una nave de piedra clara con bancos de madera y altar al fondo">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="../assets/img/logo/revikoo-symbol.svg" type="image/svg+xml">
+
+  <!-- Inter (interfaz y texto) y Cormorant Garamond (encabezados), solo los pesos usados -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="preload" as="image" href="./assets/img/demo/portada-movil.jpg" media="(max-width: 699px)" fetchpriority="high">
+  <link rel="preload" as="image" href="./assets/img/demo/portada-escritorio.jpg" media="(min-width: 700px)" fetchpriority="high">
+  <link rel="stylesheet" href="./assets/css/iglesias.css">
+  <script type="module" src="./assets/js/iglesias.js"></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="cabecera__fila">
+      <a class="cabecera__titulo" href="./">Iglesias de Madrid</a>
+      <nav class="cabecera__nav" aria-label="Navegación de la página">
+        <a class="cabecera__enlace cabecera__enlace--opcional" href="#recorrido" data-iniciar>Recorrido</a>
+        <a class="cabecera__enlace cabecera__enlace--recorrido" href="./mapa/">Mapa</a>
+        <a class="cabecera__enlace" href="../" aria-label="Volver a Revikoo"><span aria-hidden="true">←&nbsp;</span><span class="cabecera__largo">Volver a&nbsp;</span>Revikoo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- Portada: imagen plana, visible completa antes de cargar el motor 360° -->
+    <section class="portada" aria-labelledby="titulo-portada">
+      <picture class="portada__imagen">
+        <source media="(max-width: 699px)" srcset="./assets/img/demo/portada-movil.jpg" width="1080" height="1440">
+        <img src="./assets/img/demo/portada-escritorio.jpg" width="2400" height="1350" fetchpriority="high" decoding="async"
+             alt="Nave de piedra clara vista desde la entrada: pasillo central entre bancos de madera y altar al fondo bajo el ábside" data-portada-img>
+      </picture>
+      <div class="portada__texto">
+        <p class="etiqueta-demo" data-etiqueta-demo>Interior recreado · demostración</p>
+        <h1 id="titulo-portada" class="portada__titulo" data-texto="titulo">Iglesias de Madrid por dentro</h1>
+        <p class="portada__linea" data-texto="linea">Recorre un interior de demostración. Mira desde la entrada, los bancos y el frente de la nave.</p>
+        <a class="boton boton--principal" href="#recorrido" data-iniciar>Iniciar recorrido</a>
+      </div>
+    </section>
+
+    <!-- Recorrido 360° -->
+    <section class="recorrido" id="recorrido" aria-labelledby="titulo-recorrido" tabindex="-1">
+      <div class="contenedor">
+        <header class="seccion__cabecera">
+          <h2 id="titulo-recorrido" class="seccion__titulo">Recorrido 360°</h2>
+          <p class="seccion__entradilla" data-recorrido-entradilla>Arrastra para mirar alrededor. Usa las flechas de la escena o los botones de abajo para cambiar de posición.</p>
+        </header>
+
+        <div class="visor" data-visor>
+          <div class="visor__principal">
+            <div class="visor__escena" data-escena>
+              <div class="visor__pano" id="visor-pano" data-pano aria-label="Vista 360° interactiva. Arrastra para girar la cámara." role="application"></div>
+
+              <figure class="visor__previa" data-previa>
+                <img alt="" data-previa-img loading="lazy" decoding="async">
+              </figure>
+
+              <div class="visor__arranque" data-arranque>
+                <button class="boton boton--principal" type="button" data-iniciar-visor>Iniciar recorrido</button>
+              </div>
+
+              <div class="visor__respaldo" data-respaldo hidden>
+                <img alt="" data-respaldo-img decoding="async">
+                <div class="visor__aviso" role="status">
+                  <p data-respaldo-texto>No se ha podido cargar la vista 360°. Te mostramos una foto de esta posición.</p>
+                  <button class="boton boton--secundario boton--compacto" type="button" data-reintentar hidden>Reintentar 360°</button>
+                </div>
+              </div>
+
+              <p class="visor__chip visor__chip--posicion" aria-hidden="true"><span class="visor__chip-etiqueta">Estás en</span> <span data-chip-posicion>Entrada</span></p>
+              <p class="visor__chip visor__chip--demo" data-etiqueta-demo>Interior recreado · demostración</p>
+              <p class="visor__carga" data-carga hidden><span class="visor__spinner" aria-hidden="true"></span><span data-carga-texto>Cargando vista…</span></p>
+            </div>
+
+            <nav class="posiciones" aria-label="Posiciones del recorrido">
+              <ul class="posiciones__lista" data-posiciones></ul>
+            </nav>
+
+            <div class="controles" role="toolbar" aria-label="Controles de la vista" data-controles>
+              <button class="control" type="button" data-accion="ampliar">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M11 8v6M8 11h6"/></svg>
+                <span>Ampliar</span>
+              </button>
+              <button class="control" type="button" data-accion="alejar">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M8 11h6"/></svg>
+                <span>Alejar</span>
+              </button>
+              <button class="control" type="button" data-accion="restablecer">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12a7 7 0 1 0 2.1-5"/><path d="M5 4v4h4"/></svg>
+                <span>Restablecer vista</span>
+              </button>
+              <button class="control" type="button" data-accion="pantalla" hidden>
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>
+                <span data-pantalla-texto>Pantalla completa</span>
+              </button>
+            </div>
+          </div>
+
+          <aside class="visor__lateral" aria-label="Dónde estás">
+            <p class="lateral__antetitulo">Posición actual</p>
+            <h3 class="lateral__titulo" data-lateral-nombre>Entrada</h3>
+            <p class="lateral__descripcion" data-lateral-descripcion></p>
+            <p class="lateral__orientacion" data-orientacion aria-live="polite"></p>
+
+            <figure class="plano" data-plano hidden>
+              <svg class="plano__svg" data-plano-svg role="img" aria-labelledby="plano-titulo"><title id="plano-titulo">Planta de la nave con las tres posiciones</title></svg>
+              <figcaption class="plano__leyenda">Planta. El abanico indica hacia dónde miras.</figcaption>
+            </figure>
+
+            <div class="compartir">
+              <button class="boton boton--secundario" type="button" data-compartir>Compartir esta vista</button>
+              <p class="compartir__estado" data-compartir-estado role="status"></p>
+              <label class="compartir__campo" data-compartir-campo hidden>
+                <span>Copia este enlace</span>
+                <input type="text" readonly data-compartir-input>
+              </label>
+            </div>
+          </aside>
+        </div>
+
+        <p class="visually-hidden" aria-live="polite" data-anuncio></p>
+      </div>
+    </section>
+
+    <!-- Acceso al mapa de todas las iglesias -->
+    <section class="banda-mapa" aria-labelledby="titulo-banda-mapa">
+      <div class="contenedor banda-mapa__fila">
+        <div>
+          <h2 id="titulo-banda-mapa" class="seccion__titulo">Todas las iglesias de la Comunidad de Madrid</h2>
+          <p>Busca por nombre, municipio o distrito y abre la ficha de cada iglesia en el mapa. Listado elaborado con datos de OpenStreetMap.</p>
+        </div>
+        <a class="boton boton--principal" href="./mapa/">Abrir el mapa de iglesias</a>
+      </div>
+    </section>
+
+    <!-- Ficha del interior -->
+    <section class="ficha" id="ficha" aria-labelledby="titulo-ficha">
+      <div class="contenedor ficha__rejilla">
+        <figure class="ficha__portada">
+          <img data-ficha-portada src="./assets/img/demo/portada-ficha.jpg" width="960" height="600" loading="lazy" decoding="async" alt="">
+        </figure>
+        <div class="ficha__datos">
+          <p class="ficha__tipo"><span class="insignia" data-ficha-modo>Recorrido 360°</span> <span class="insignia insignia--demo" data-etiqueta-demo>Interior recreado · demostración</span></p>
+          <h2 id="titulo-ficha" class="seccion__titulo" data-ficha-nombre>Interior de demostración</h2>
+          <p class="ficha__ubicacion" data-ficha-ubicacion hidden></p>
+          <p class="ficha__resumen" data-ficha-resumen></p>
+          <dl class="ficha__lista" data-ficha-lista></dl>
+          <p class="ficha__fuente" data-ficha-fuente hidden></p>
+        </div>
+      </div>
+
+      <div class="contenedor">
+        <h3 class="galeria__titulo">Fotos de cada posición</h3>
+        <p class="galeria__nota">Disponibles también si tu navegador no puede mostrar la vista 360°.</p>
+        <ul class="galeria" data-galeria></ul>
+      </div>
+
+      <div class="contenedor catalogo" data-catalogo hidden>
+        <h3 class="galeria__titulo">Otros interiores</h3>
+        <ul class="catalogo__lista" data-catalogo-lista></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__fila">
+      <p>Iglesias de Madrid por dentro · versión de prueba.</p>
+      <p>Visor 360°: <a href="https://pannellum.org/" rel="noopener">Pannellum 2.5.7</a> (licencia MIT).</p>
+      <p><a href="../">Volver a Revikoo</a></p>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" data-lightbox aria-labelledby="lightbox-titulo">
+    <form method="dialog" class="lightbox__cerrar-form">
+      <button class="lightbox__cerrar" type="submit" aria-label="Cerrar foto">×</button>
+    </form>
+    <figure class="lightbox__figura">
+      <img data-lightbox-img alt="">
+      <figcaption>
+        <strong id="lightbox-titulo" data-lightbox-titulo></strong>
+        <span data-lightbox-credito></span>
+      </figcaption>
+    </figure>
+  </dialog>
+</body>
+</html>

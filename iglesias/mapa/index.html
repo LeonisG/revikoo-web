@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <title>Mapa de iglesias de la Comunidad de Madrid · Iglesias de Madrid por dentro</title>
+  <meta name="description" content="Mapa y listado de las iglesias y parroquias de la Comunidad de Madrid, con una ficha para cada una. Datos de OpenStreetMap.">
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://revikoo.com/iglesias/mapa/">
+  <meta name="theme-color" content="#F5F1E8">
+  <link rel="icon" href="../../assets/img/logo/revikoo-symbol.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+
+  <link rel="stylesheet" href="../assets/css/iglesias.css">
+  <link rel="stylesheet" href="../assets/css/mapa.css">
+  <script type="module" src="../assets/js/mapa.js"></script>
+</head>
+<body class="pagina-mapa">
+  <a class="saltar" href="#resultados">Saltar al listado</a>
+
+  <header class="cabecera">
+    <div class="cabecera__fila">
+      <a class="cabecera__titulo" href="../">Iglesias de Madrid</a>
+      <nav class="cabecera__nav" aria-label="Navegación de la página">
+        <a class="cabecera__enlace cabecera__enlace--recorrido" href="../#recorrido">Recorrido</a>
+        <a class="cabecera__enlace" href="../../" aria-label="Volver a Revikoo"><span aria-hidden="true">←&nbsp;</span><span class="cabecera__largo">Volver a&nbsp;</span>Revikoo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="explorador" id="contenido">
+    <section class="explorador__panel" aria-labelledby="titulo-mapa">
+      <div class="explorador__cabeza">
+        <h1 id="titulo-mapa" class="explorador__titulo">Iglesias de la Comunidad de Madrid</h1>
+        <p class="explorador__fuente" data-fuente>Datos de OpenStreetMap.</p>
+      </div>
+
+      <form class="filtros" role="search" data-filtros>
+        <label class="filtros__campo filtros__campo--buscar">
+          <span>Buscar</span>
+          <input type="search" name="q" autocomplete="off" placeholder="Nombre, municipio, distrito o calle" data-buscar>
+        </label>
+        <div class="filtros__fila">
+          <label class="filtros__campo">
+            <span>Confesión</span>
+            <select name="conf" data-confesion></select>
+          </label>
+          <label class="filtros__campo">
+            <span>Municipio</span>
+            <select name="m" data-municipio>
+              <option value="">Todos</option>
+            </select>
+          </label>
+        </div>
+      </form>
+
+      <p class="explorador__recuento" role="status" data-recuento>Cargando iglesias…</p>
+      <ol class="resultados" id="resultados" tabindex="-1" aria-label="Iglesias encontradas" data-resultados></ol>
+      <button class="boton boton--secundario boton--compacto resultados__mas" type="button" data-mas hidden>Mostrar más</button>
+    </section>
+
+    <section class="explorador__mapa" aria-label="Mapa de iglesias">
+      <div class="mapa" id="mapa" data-mapa></div>
+      <p class="mapa__aviso" data-mapa-aviso hidden></p>
+      <ul class="leyenda" aria-label="Leyenda">
+        <li><span class="leyenda__punto leyenda__punto--catolica"></span>Católica</li>
+        <li><span class="leyenda__punto leyenda__punto--sin-indicar"></span>Sin indicar</li>
+        <li data-leyenda-otra hidden><span class="leyenda__punto leyenda__punto--otra"></span>Otra confesión</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
