@@ -57,6 +57,23 @@ export function cargarDirectorio() {
 }
 
 let promesaLeaflet = null;
+const URL_FOTOS = new URL('../data/fotos.json', import.meta.url);
+
+/** Fotos con licencia libre por id de iglesia. Si faltan, la web sigue sin fotos. */
+export async function cargarFotos() {
+  try {
+    const r = await fetch(URL_FOTOS);
+    if (!r.ok) return {};
+    return (await r.json()).fotos || {};
+  } catch {
+    return {};
+  }
+}
+
+export function urlFoto(foto) {
+  return new URL(`../img/iglesias/${foto.archivo}`, import.meta.url).href;
+}
+
 export function cargarLeaflet() {
   if (window.L) return Promise.resolve(window.L);
   if (promesaLeaflet) return promesaLeaflet;

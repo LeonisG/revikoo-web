@@ -110,6 +110,56 @@ Actualizar el directorio (las dos consultas están en la cabecera del script):
 python iglesias/herramientas/directorio_osm.py CARPETA_CON_LOS_JSON iglesias/assets/data/directorio.json
 ```
 
+## Fotos de las iglesias
+
+Las fichas muestran una foto exterior y, si la hay, otra del interior, con
+autor, licencia y enlace al original bajo cada una (lo exige la licencia).
+
+- **Solo Wikimedia Commons** y solo licencias libres que permiten uso comercial
+  citando la fuente: CC0, dominio público, CC BY y CC BY-SA. No se usan fotos
+  de Google Maps, webs parroquiales ni redes sociales: tienen derechos
+  reservados.
+- Imágenes en `assets/img/iglesias/<id>.jpg` y `<id>-interior.jpg`
+  (1280 px de ancho, ≤ 200 KB). Créditos en `assets/data/fotos.json`.
+- Una iglesia sin foto se ve como hasta ahora.
+
+Se generan con `herramientas/fotos_commons.py` en tres pasos:
+
+```sh
+# 1. Fotos seguras: la imagen principal (P18) y la del interior (P5775) que
+#    Wikidata asocia a cada iglesia. Se descargan sin revisión.
+python iglesias/herramientas/fotos_commons.py seguras
+
+# 2. Candidatas para el resto: fotos de Commons a menos de 100 m y fotos de
+#    interior de su categoría. No descarga nada; escribe
+#    herramientas/fotos-candidatas.json.
+python iglesias/herramientas/fotos_commons.py candidatas
+
+# 3. Revisión: abre http://localhost:8000/iglesias/herramientas/revisar-fotos.html,
+#    marca cada foto válida como exterior o interior (o «Ninguna sirve»),
+#    pulsa «Exportar aprobadas» y descarga solo esas:
+python iglesias/herramientas/fotos_commons.py aprobar RUTA/fotos-aprobadas.json
+```
+
+La página de revisión guarda el progreso en el navegador, así que se puede
+hacer en varias sesiones. Las iglesias revisadas salen de la lista de
+candidatas al aprobar. Wikimedia limita el ritmo de descarga: el script espera
+3 s entre imágenes y respeta las pausas que pida el servidor.
+
+**Estado a 14-12-2026:** 80 iglesias con foto exterior y 9 con foto de
+interior. Faltan 147 fotos de Wikidata que Wikimedia frenó por su
+límite de ritmo, y las candidatas aún no se han generado. Para retomarlo,
+`seguras` sigue donde se quedó (no repite las ya descargadas) y se detiene
+solo si Wikimedia pide esperar más de dos minutos;
+`seguras --solo-locales` registra las imágenes que ya estén en disco sin
+descargar nada. Wikimedia frena más a los clientes sin datos de contacto:
+antes de una descarga grande, pon una web o un correo de contacto en la
+constante `UA` del script.
+
+Para las iglesias sin ninguna foto libre, lo realista es pedirlas a la
+parroquia o al arzobispado con autorización por escrito, igual que las
+capturas para el recorrido 360°.
+
 ## Interior recreado: cómo se generó
 
 ```sh
@@ -161,4 +211,5 @@ portada-escritorio.jpg   2400x1350  calidad 86      248 KB
 portada-movil.jpg        1080x1440  calidad 86      125 KB
 portada-ficha.jpg        960x600  calidad 86       72 KB
 directorio.json          1.226 iglesias                373 KB (≈60 KB con gzip)
+fotos de iglesias        89 imágenes, lado mayor 1280 px   ≤ 200 KB cada una (solo se carga la de la ficha abierta)
 ```

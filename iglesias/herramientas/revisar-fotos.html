@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Revisar fotos candidatas · Iglesias de Madrid (uso interno)</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="icon" href="../../assets/img/logo/revikoo-symbol.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/iglesias.css">
+  <link rel="stylesheet" href="./revisar-fotos.css">
+  <script type="module" src="./revisar-fotos.js"></script>
+</head>
+<body>
+  <header class="revision__cabecera">
+    <div class="contenedor">
+      <h1>Revisar fotos candidatas</h1>
+      <p>
+        Fotos de Wikimedia Commons con licencia libre, encontradas cerca de cada iglesia o en su categoría.
+        Marca la que sirva como <strong>exterior</strong> o <strong>interior</strong>, o pulsa «Ninguna sirve».
+        Tu progreso se guarda en este navegador. Al terminar, exporta y ejecuta
+        <code>python iglesias/herramientas/fotos_commons.py aprobar RUTA/fotos-aprobadas.json</code>.
+      </p>
+      <div class="revision__barra">
+        <p class="revision__estado" data-estado aria-live="polite">Cargando…</p>
+        <label class="revision__filtro"><input type="checkbox" data-solo-nombre> Solo si el nombre coincide</label>
+        <label class="revision__filtro"><input type="checkbox" data-ver-revisadas> Ver revisadas</label>
+        <button class="boton boton--principal" type="button" data-exportar>Exportar aprobadas</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="contenedor revision" id="contenido">
+    <ol class="revision__lista" data-lista></ol>
+    <p class="revision__mas"><button class="boton boton--secundario" type="button" data-mas hidden>Mostrar más iglesias</button></p>
+  </main>
+</body>
+</html>

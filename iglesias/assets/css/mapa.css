@@ -187,6 +187,20 @@
 .cercanas strong { font-weight: 600; }
 .cercanas span { flex: none; color: var(--tinta-2); font-size: .875rem; }
 
+/* Fotos con crédito (Wikimedia Commons) */
+.foto-iglesia { margin: 0 0 1.75rem; }
+.foto-iglesia img {
+  display: block; width: 100%; height: auto;
+  aspect-ratio: 3 / 2; object-fit: cover;
+  border-radius: var(--radio);
+  background: var(--marfil-2);
+}
+.foto-iglesia--vertical img { aspect-ratio: 4 / 3; object-position: 50% 30%; }
+.foto-iglesia figcaption { margin-top: .45rem; font-size: .75rem; line-height: 1.45; color: var(--tinta-2); }
+.foto-iglesia figcaption a { color: inherit; text-decoration-color: var(--piedra); text-underline-offset: .15em; }
+.foto-iglesia figcaption a:hover { color: var(--oliva); }
+.ficha-dir__bloque .foto-iglesia { margin-bottom: 1rem; }
+
 .recorrido-pendiente {
   padding: 1rem 1.1rem;
   background: var(--marfil-2); border: 1px solid var(--piedra); border-radius: var(--radio);

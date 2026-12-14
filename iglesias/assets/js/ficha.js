@@ -6,8 +6,8 @@
 import { CATALOGO } from './catalogo.js';
 import {
   COLORES, TESELAS,
-  cargarDirectorio, cargarLeaflet, distancia, formatearFecha, formatoDistancia, lugar,
-  urlComoLlegar, urlFicha, urlGoogleMaps, urlOSM, urlWikipedia,
+  cargarDirectorio, cargarFotos, cargarLeaflet, distancia, formatearFecha, formatoDistancia, lugar,
+  urlComoLlegar, urlFicha, urlFoto, urlGoogleMaps, urlOSM, urlWikipedia,
 } from './directorio.js';
 
 const $ = (sel, raiz = document) => raiz.querySelector(sel);
@@ -55,7 +55,27 @@ function filas(dl, lista) {
   }
 }
 
-function pintar(i, datos) {
+/** Figura con la foto y su crédito (autor, licencia y origen, como pide la licencia). */
+function figuraFoto(foto, alt, { principal = false } = {}) {
+  const figura = elemento('figure', `foto-iglesia${principal ? ' foto-iglesia--principal' : ''}`);
+  const img = elemento('img');
+  img.src = urlFoto(foto);
+  img.alt = alt;
+  img.width = foto.ancho;
+  img.height = foto.alto;
+  img.decoding = 'async';
+  if (principal) img.fetchPriority = 'high';
+  else img.loading = 'lazy';
+  if (foto.alto > foto.ancho) figura.classList.add('foto-iglesia--vertical');
+  const pie = elemento('figcaption');
+  pie.append('Foto: ', enlace(foto.autor, foto.pagina), ' · ');
+  pie.append(foto.licenciaUrl ? enlace(foto.licencia, foto.licenciaUrl) : foto.licencia);
+  pie.append(' · Wikimedia Commons');
+  figura.append(img, pie);
+  return figura;
+}
+
+function pintar(i, datos, fotos) {
   document.title = `${i.nombre} · Iglesias de Madrid por dentro`;
   $('[data-nombre]').textContent = i.nombre;
   $('[data-lugar]').textContent = [i.direccion, lugar(i)].filter(Boolean).join(' · ');
@@ -68,6 +88,9 @@ function pintar(i, datos) {
   const insignias = $('[data-insignias]');
   insignias.append(elemento('span', 'insignia', i.tipo), elemento('span', 'insignia insignia--demo', i.confesionTexto === 'Sin indicar' ? 'Confesión sin indicar' : i.confesionTexto));
   if (i.patrimonio) insignias.append(elemento('span', 'insignia insignia--demo', 'Bien patrimonial'));
+
+  const foto = fotos[i.id] || {};
+  if (foto.exterior) $('[data-foto]').append(figuraFoto(foto.exterior, `Fotografía de ${i.nombre}`, { principal: true }));
 
   $('[data-google]').href = urlGoogleMaps(i);
   $('[data-llegar]').href = urlComoLlegar(i);
@@ -92,8 +115,13 @@ function pintar(i, datos) {
   } else {
     const demo = elemento('p');
     demo.append(enlace('Ver cómo será el recorrido con el interior de demostración', '../#recorrido', false));
+    if (foto.interior) {
+      recorrido.before(figuraFoto(foto.interior, `Interior de ${i.nombre}`));
+    }
     recorrido.append(
-      elemento('p', null, 'Todavía no hay recorrido 360° ni fotos del interior de esta iglesia. Se añadirán cuando se capturen con permiso de la parroquia.'),
+      elemento('p', null, foto.interior
+        ? 'Todavía no hay recorrido 360° de esta iglesia. Se añadirá cuando se capture con permiso de la parroquia.'
+        : 'Todavía no hay recorrido 360° ni fotos del interior de esta iglesia. Se añadirán cuando se capturen con permiso de la parroquia.'),
       demo,
     );
   }
@@ -164,6 +192,7 @@ async function pintarMiniMapa(i, vecinas) {
 async function init() {
   const id = new URLSearchParams(window.location.search).get('id');
   let datos;
+  const fotos = cargarFotos();
   try {
     datos = await cargarDirectorio();
   } catch (err) {
@@ -179,7 +208,7 @@ async function init() {
     return;
   }
   $('[data-ficha]').hidden = false;
-  pintar(iglesia, datos);
+  pintar(iglesia, datos, await fotos);
 }
 
 init();

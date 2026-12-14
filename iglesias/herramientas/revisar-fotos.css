@@ -1,0 +1,45 @@
+/* Página interna de revisión de fotos candidatas */
+.revision__cabecera {
+  position: sticky; top: 0; z-index: 5;
+  padding: 1rem 0;
+  background: var(--marfil); border-bottom: 1px solid var(--piedra);
+}
+.revision__cabecera h1 { margin: 0 0 .35rem; font-family: var(--serif); font-size: 1.9rem; }
+.revision__cabecera p { margin: 0 0 .75rem; max-width: 70rem; font-size: .9375rem; color: var(--tinta-2); }
+.revision__cabecera code { font-size: .8125rem; background: var(--marfil-2); padding: .1em .35em; border-radius: 4px; }
+.revision__barra { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; }
+.revision__estado { margin: 0 !important; font-weight: 600; color: var(--tinta) !important; }
+.revision__filtro { display: inline-flex; align-items: center; gap: .4rem; font-size: .9375rem; }
+
+.revision { padding-top: 1.5rem; padding-bottom: 4rem; }
+.revision__lista { margin: 0; padding: 0; list-style: none; }
+.revision__iglesia { padding: 1.25rem 0 1.5rem; border-bottom: 1px solid var(--piedra); }
+.revision__iglesia.es-revisada { opacity: .6; }
+.revision__cab { display: flex; justify-content: space-between; align-items: start; gap: 1rem; margin-bottom: .9rem; }
+.revision__cab h2 { margin: 0 0 .2rem; font-family: var(--serif); font-size: 1.45rem; line-height: 1.15; }
+.revision__datos { margin: 0; font-size: .875rem; color: var(--tinta-2); }
+.revision__datos a { color: var(--oliva); }
+.revision__ninguna { flex: none; }
+
+.revision__fotos {
+  display: grid; gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+  margin: 0; padding: 0; list-style: none;
+}
+.candidata { display: flex; flex-direction: column; border: 2px solid transparent; border-radius: var(--radio); padding: .35rem; }
+.candidata.es-elegida { border-color: var(--oliva); background: var(--marfil-2); }
+.candidata__marco { display: block; aspect-ratio: 4 / 3; border-radius: calc(var(--radio) - 4px); overflow: hidden; background: var(--marfil-2); }
+.candidata__marco img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.candidata__pie { display: grid; gap: .15rem; margin: .4rem 0 .5rem; font-size: .75rem; color: var(--tinta-2); }
+.candidata__titulo { color: var(--tinta); font-weight: 500; overflow-wrap: anywhere; }
+.candidata__botones { display: flex; gap: .4rem; margin-top: auto; }
+.candidata__boton {
+  flex: 1; min-height: 2.5rem;
+  border: 1px solid var(--oliva); border-radius: 999px;
+  background: transparent; color: var(--oliva);
+  font: inherit; font-size: .875rem; font-weight: 600; cursor: pointer;
+}
+.candidata__boton.es-sugerido { border-style: dashed; }
+.candidata__boton[aria-pressed="true"] { background: var(--oliva); color: var(--marfil); border-style: solid; }
+.candidata__boton:focus-visible { outline: 3px solid var(--oliva); outline-offset: 2px; }
+.revision__mas { text-align: center; margin-top: 2rem; }
